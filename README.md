@@ -41,8 +41,5 @@ The project uses Python and SQL to clean, classify, analyze, and cluster mushroo
 
 Python programming, SQL querying, data cleaning, data manipulation, exploratory data analysis, clustering, and analytical problem-solving.
 
-## Project Background
 
-Completed as academic coursework for CSE 6040 – Computing for Data Analytics, Georgia Institute of Technology's Online Master of Science in Analytics program.
 
-*This repository is a personal portfolio presentation of academic learning. It is not an official Georgia Tech repository.*
